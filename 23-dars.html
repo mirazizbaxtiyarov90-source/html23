@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registratsiya Formasi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+   background-image: url(rasm.jpg);
+
+    }
+
+    .form-container {
+  
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 50px rgb(255, 255, 255);
+      width: 300px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    label {
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    input[type="submit"] {
+      background-color: #289607;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+    .form-footer {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .form-footer a {
+      text-decoration: none;
+      color: #4CAF50;
+    }
+
+    .form-footer a:hover {
+      text-decoration: underline;
+    }
+  p{
+    color: rgb(0, 255, 0);
+  }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="form-container">
+      <h2>Registratsiya</h2>
+      <form action="/register" method="POST">
+        <label for="username">Foydalanuvchi nomi</label>
+        <input type="text" id="username" name="username" required>
+        <label for="password">Parol</label>
+        <input type="password" id="password" name="password" required>
+
+        <input type="submit" value="Ro'yxatdan o'tish">
+      </form>
+      <div class="form-footer">
+        <p>Allaqachon akkauntingiz bormi? <a href="/login">Kirish</a></p>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
